@@ -37,6 +37,8 @@ android {
 
 dependencies {
 
+    compileOnly(libs.lombok)
+    runtimeOnly(libs.lombok)
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)
