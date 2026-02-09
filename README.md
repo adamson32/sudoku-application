@@ -2,7 +2,7 @@
 
 # Sudoku App - android game
 <br/>
-Mobile Sudoku game for Android written in Java, featuring multiple difficulty levels, move validation, and game state saving.
+Mobile Sudoku game for Android written in Java, featuring multiple difficulty levels, move validation, and game state saving.<br/>
 [Google Play Store](https://play.google.com/store/apps/details?id=com.puzzle.sudokuapp)
 <br/><br/>
 <img width="196" height="324" alt="Main menu screen" src="https://github.com/user-attachments/assets/19e98096-4689-4cb5-b783-05eb844746c7" />
