@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">sudoku_application</string>
+    <string name="new_game_button">NEW GAME</string>
 </resources>

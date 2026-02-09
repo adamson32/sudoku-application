@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="text_size_sudoku_title">22sp</dimen>
+
+    <!--    button menu-->
+    <dimen name="width_menu_button">230dp</dimen>
+    <dimen name="height_menu_button">50dp</dimen>
+    <dimen name="text_size_menu_button">21sp</dimen>
+    <dimen name="margin_top_between_menu_buttons">20dp</dimen>
+
+</resources>

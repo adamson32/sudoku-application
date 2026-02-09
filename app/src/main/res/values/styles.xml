@@ -1,0 +1,13 @@
+<resources>
+
+    <style name="style_button_main_menu">
+        <item name="android:layout_width">@dimen/width_menu_button</item>
+        <item name="android:layout_height">@dimen/height_menu_button</item>
+        <item name="android:textSize">@dimen/text_size_menu_button</item>
+        <item name="android:layout_marginTop">@dimen/margin_top_between_menu_buttons</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:soundEffectsEnabled">false</item>
+    </style>
+
+</resources>
